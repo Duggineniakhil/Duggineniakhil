@@ -19,6 +19,20 @@
 
 <br/>
 
+## 👨‍💻 About Me
+
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer coding animation" />
+
+- 🎓 Final-year **B.Tech CSE** student at **Amrita Vishwa Vidyapeetham, Coimbatore** (2027)
+- 🛠️ I build **full-stack products** and **AI agents** that people can actually use
+- 🎙️ Working on **voice AI** for code-mixed Indian speech in **Rust**
+- 🤖 I like making LLMs reliable: tool calling, guardrails, human review and evals
+- 👁️ Trained computer-vision models with **PyTorch** and **YOLO**
+- 🏆 **2 AI hackathon podiums**: Winner at Fetch-A-Thon 3.0, 2nd at NitroStack
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/akhil-duggineni-b29a0529b/) or by [email](mailto:duggineniakhil1@gmail.com)
+
+<br clear="right"/>
+
 ## ⚡ Tech Stack
 
 <div align="center">
@@ -51,19 +65,14 @@
 | 🥇 **Winner**, Best Agentverse Deployment, Fetch-A-Thon 3.0 | **[SupplyShock](https://github.com/yokshith09/SupplyShock)** (team CREED) | Multi-agent system that detects supply-chain disruptions, finds the orders at risk and suggests alternate suppliers. |
 | 🥈 **2nd Place**, Manufacturing & Industry 4.0, NitroStack AI Agentic Hackathon | **[SymBioForge](https://github.com/Duggineniakhil/SymBioForge)** · [Live](https://sym-bio-forge.vercel.app) | 8 AI agents that match one factory's waste to another factory's raw materials and generate compliance reports. |
 
-## 📊 GitHub Activity
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Duggineniakhil&show_icons=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&bg_color=00000000" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Duggineniakhil&layout=compact&hide_border=true&title_color=58A6FF&text_color=8B949E&bg_color=00000000&langs_count=6" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Duggineniakhil&hide_border=true&background=00000000&ring=58A6FF&fire=F0B72F&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=30363D" alt="Contribution streak" />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake.svg?v=2" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Duggineniakhil/Duggineniakhil/output/github-snake-dark.svg?v=2" />
 </picture>
 
 </div>
